@@ -19,4 +19,4 @@ python log_analyzer.py
 ```
 
 ## Author
-Yehuda Benisti
+Tiran Benisti
